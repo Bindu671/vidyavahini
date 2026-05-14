@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Vidya-Vahini Transport</string>
+    <string name="firebase_database_url">https://vidya-vahini-transport-default-rtdb.firebaseio.com</string>
+    <string name="brand_kn">ವಿದ್ಯಾ-ವಾಹಿನಿ</string>
+    <string name="brand_en">Vidya-Vahini</string>
+    <string name="tagline">ಗ್ರಾಮೀಣ ವಿದ್ಯಾರ್ಥಿ ಬಸ್ ಸಹಾಯ</string>
+    <string name="continue_label">Continue</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="english">English</string>
+    <string name="phone_number">Phone number</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="otp_code">OTP code</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="live_status">Live Bus Status</string>
+    <string name="ping_bus">Bus Just Crossed</string>
+    <string name="safe_reach">Reached College</string>
+    <string name="breakdown">Report Breakdown</string>
+    <string name="settings">Settings</string>
+    <string name="alerts">Alerts</string>
+    <string name="offline_sync">Offline Sync</string>
+</resources>

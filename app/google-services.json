@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "490900112233",
+    "project_id": "vidya-vahini-transport",
+    "storage_bucket": "vidya-vahini-transport.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:490900112233:android:3a9fd7ca3a9f9186def3f8",
+        "android_client_info": {
+          "package_name": "com.mindmatrix.vidyavahini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAReUd0jNtR9bF2kS7Hv3Jb496Ris7rGVw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,124 @@
+{
+  "admins": {
+    "ADMIN_FIREBASE_UID": true
+  },
+  "users": {
+    "studentUid001": {
+      "uid": "studentUid001",
+      "phone": "+919999999999",
+      "name": "Asha",
+      "college": "VTU Regional Centre",
+      "routeId": "college_hassan_vtu_01",
+      "stopId": "salagame_gate",
+      "emergencyContact": "+918888888888",
+      "language": "kn",
+      "parentNotificationEnabled": true
+    }
+  },
+  "routes": {
+    "college_hassan_vtu_01": {
+      "id": "college_hassan_vtu_01",
+      "routeType": "COLLEGE",
+      "nameKn": "ಹಾಸನ - VTU ಕಾಲೇಜು ಮಾರ್ಗ",
+      "nameEn": "Hassan - VTU College Route",
+      "updatedAtMillis": 1778000000000,
+      "stops": [
+        {
+          "id": "hassan_bus_stand",
+          "nameKn": "ಹಾಸನ ಬಸ್ ನಿಲ್ದಾಣ",
+          "nameEn": "Hassan Bus Stand",
+          "order": 0,
+          "avgMinutesFromStart": 0,
+          "latitude": 13.0068,
+          "longitude": 76.0996
+        },
+        {
+          "id": "b_m_road",
+          "nameKn": "ಬಿ.ಎಂ. ರಸ್ತೆ",
+          "nameEn": "B.M. Road",
+          "order": 1,
+          "avgMinutesFromStart": 8,
+          "latitude": 13.0038,
+          "longitude": 76.1121
+        },
+        {
+          "id": "salagame_gate",
+          "nameKn": "ಸಾಲಗಾಮೆ ಗೇಟ್",
+          "nameEn": "Salagame Gate",
+          "order": 2,
+          "avgMinutesFromStart": 18,
+          "latitude": 12.9905,
+          "longitude": 76.139
+        }
+      ]
+    }
+  },
+  "busStatus": {
+    "college_hassan_vtu_01": {
+      "routeId": "college_hassan_vtu_01",
+      "currentStopId": "b_m_road",
+      "currentLandmarkKn": "ಬಿ.ಎಂ. ರಸ್ತೆ",
+      "currentLandmarkEn": "B.M. Road",
+      "nextStopId": "salagame_gate",
+      "updatedBy": "studentUid001",
+      "updatedAtMillis": 1778000000000,
+      "status": "RUNNING",
+      "delayMinutes": 4
+    }
+  },
+  "pingUpdates": {
+    "college_hassan_vtu_01": {
+      "ping001": {
+        "id": "ping001",
+        "routeId": "college_hassan_vtu_01",
+        "stopId": "b_m_road",
+        "landmarkKn": "ಬಿ.ಎಂ. ರಸ್ತೆ",
+        "landmarkEn": "B.M. Road",
+        "userId": "studentUid001",
+        "timestampMillis": 1778000000000,
+        "synced": true
+      }
+    }
+  },
+  "alerts": {
+    "college_hassan_vtu_01": {
+      "alert001": {
+        "id": "alert001",
+        "routeId": "college_hassan_vtu_01",
+        "type": "BREAKDOWN",
+        "titleKn": "ಬಸ್ ಸಮಸ್ಯೆ",
+        "titleEn": "Bus breakdown",
+        "messageKn": "ಮಾರ್ಗದಲ್ಲಿ ಬಸ್ ಸಮಸ್ಯೆ ವರದಿ ಆಗಿದೆ.",
+        "messageEn": "A breakdown was reported on this route.",
+        "createdBy": "studentUid001",
+        "createdAtMillis": 1778000000000,
+        "active": true,
+        "alternateOptions": "KSRTC local bus, shared auto, call college transport office"
+      }
+    }
+  },
+  "notifications": {
+    "college_hassan_vtu_01": {
+      "notification001": {
+        "titleKn": "ಬಸ್ ಬರುತ್ತಿದೆ",
+        "titleEn": "Bus approaching",
+        "bodyKn": "ಬಸ್ ಮುಂದಿನ ನಿಲ್ದಾಣದತ್ತ ಬರುತ್ತಿದೆ.",
+        "bodyEn": "The bus is approaching the next stop.",
+        "createdAtMillis": 1778000000000
+      }
+    }
+  },
+  "parentNotifications": {
+    "studentUid001": {
+      "parent001": {
+        "id": "parent001",
+        "uid": "studentUid001",
+        "emergencyContact": "+918888888888",
+        "messageKn": "Asha ಸುರಕ್ಷಿತವಾಗಿ ಕಾಲೇಜಿಗೆ ತಲುಪಿದ್ದಾರೆ.",
+        "messageEn": "Asha has safely reached college.",
+        "createdAtMillis": 1778000000000,
+        "delivered": false
+      }
+    }
+  }
+}
